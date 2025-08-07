@@ -10,6 +10,9 @@ const index = async () => {
   }
 }
 
+const show=async()=>{
+    console.log ('inside show service')
+}
 export {
   index,
 }
